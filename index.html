@@ -1,0 +1,250 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#18242d">
+  <title>Cathodic Protection Engineering Notes | YIRUI Alloy</title>
+  <meta name="description" content="A YIRUI Alloy reference for specifying galvanic and impressed-current anodes, CP test stations, and Cu/CuSO4 reference electrodes. Download the specification inputs CSV.">
+  <link rel="canonical" href="https://ben15155.github.io/cathodic-protection-engineering-notes/">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Cathodic Protection Engineering Notes | YIRUI Alloy">
+  <meta property="og:description" content="A YIRUI Alloy reference for specifying galvanic and impressed-current anodes, CP test stations, and Cu/CuSO4 reference electrodes. Download the specification inputs CSV.">
+  <meta property="og:url" content="https://ben15155.github.io/cathodic-protection-engineering-notes/">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://yiruialloy.com/#organization",
+        "name": "YIRUI Alloy",
+        "legalName": "Jiaozuo Yirui Alloy Material Co., Ltd.",
+        "url": "https://yiruialloy.com/"
+      },
+      {
+        "@type": "TechArticle",
+        "@id": "https://ben15155.github.io/cathodic-protection-engineering-notes/#article",
+        "url": "https://ben15155.github.io/cathodic-protection-engineering-notes/",
+        "headline": "Cathodic Protection Engineering Notes",
+        "description": "Specification guidance for galvanic and impressed-current anodes, CP test stations, and Cu/CuSO4 reference electrodes.",
+        "author": {"@id": "https://yiruialloy.com/#organization"},
+        "publisher": {"@id": "https://yiruialloy.com/#organization"},
+        "dateModified": "2026-12-02",
+        "inLanguage": "en",
+        "license": "https://creativecommons.org/licenses/by/4.0/",
+        "hasPart": {"@id": "https://ben15155.github.io/cathodic-protection-engineering-notes/#specification-data"}
+      },
+      {
+        "@type": "Dataset",
+        "@id": "https://ben15155.github.io/cathodic-protection-engineering-notes/#specification-data",
+        "name": "Cathodic Protection Specification Inputs",
+        "description": "An eight-row reference with selection basis, procurement inputs, and source links for cathodic protection anodes and monitoring equipment.",
+        "url": "https://ben15155.github.io/cathodic-protection-engineering-notes/#specification-data",
+        "creator": {"@id": "https://yiruialloy.com/#organization"},
+        "inLanguage": "en",
+        "isAccessibleForFree": true,
+        "license": "https://creativecommons.org/licenses/by/4.0/",
+        "keywords": ["cathodic protection", "sacrificial anodes", "ICCP", "reference electrodes", "CP test stations"],
+        "distribution": {
+          "@type": "DataDownload",
+          "encodingFormat": "text/csv",
+          "contentUrl": "https://ben15155.github.io/cathodic-protection-engineering-notes/cp-specification-inputs.csv"
+        }
+      }
+    ]
+  }
+  </script>
+  <style>
+    :root {
+      color-scheme: light;
+      --ink: #18242d;
+      --muted: #435562;
+      --line: #d7dbd9;
+      --paper: #f7f5ef;
+      --accent: #87501d;
+      font: 16px/1.6 system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+      color: var(--ink);
+      background: var(--paper);
+    }
+    *, *::before, *::after { box-sizing: border-box; }
+    body { margin: 0; }
+    h1, h2, h3, p { margin: 0; }
+    h1, h2, h3 { line-height: 1.15; }
+    h2 { font-size: clamp(1.45rem, 4vw, 2.15rem); letter-spacing: -.025em; }
+    h3 { font-size: 1.12rem; }
+    a { color: var(--accent); text-underline-offset: .18em; }
+    a:hover { text-decoration-thickness: .13em; }
+    a:focus-visible { outline: 3px solid #9a5420; outline-offset: 4px; }
+    .wrap { max-width: 71rem; width: calc(100% - clamp(2rem, 8vw, 7rem)); margin-inline: auto; }
+    .skip { position: absolute; z-index: 1; top: .75rem; left: .75rem; background: #fff; padding: .5rem 1rem; transform: translateY(-180%); }
+    .skip:focus { transform: none; }
+    .masthead { color: #fff; background: var(--ink); border-bottom: 3px solid #b37436; }
+    .masthead a { color: #fff; }
+    .masthead a:focus-visible { outline-color: #ffd6a5; }
+    .masthead-row { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: .5rem 1rem; padding-block: 1rem; border-bottom: 1px solid #52616b; }
+    .wordmark { font-weight: 750; letter-spacing: .04em; text-decoration: none; }
+    .repo-link { font-size: .92rem; }
+    .hero { padding-block: clamp(2rem, 6vw, 4.6rem); }
+    h1 { max-width: 13.5ch; font-size: clamp(2.3rem, 6.4vw, 4.8rem); letter-spacing: -.04em; }
+    .lead { max-width: 56ch; margin-top: 1.1rem; color: #e2e9ec; font-size: clamp(1.02rem, 2.55vw, 1.24rem); }
+    .hero-actions { display: flex; flex-wrap: wrap; align-items: center; gap: .7rem 1.25rem; margin-top: 1.55rem; }
+    .button { display: inline-flex; align-items: center; justify-content: center; min-height: 2.75rem; max-width: 100%; padding: .55rem .95rem; background: var(--accent); color: #fff; text-decoration: none; font-weight: 680; border-radius: .18rem; }
+    .button:hover { background: #6c3b13; }
+    .masthead .button { background: #f3e5d0; color: var(--ink); }
+    .masthead .button:hover { background: #ffdcd0; }
+    .section-nav { background: #fff; border-bottom: 1px solid var(--line); }
+    .section-nav ul { display: flex; flex-wrap: wrap; gap: .35rem 1.35rem; margin-block: 0; padding: .8rem 0; list-style: none; }
+    .section-nav a { display: inline-block; padding-block: .28rem; color: var(--ink); font-weight: 650; }
+    section { margin-block: clamp(2.35rem, 6vw, 4.4rem); scroll-margin-top: 1rem; }
+    .section-intro { max-width: 70ch; color: var(--muted); margin-top: .75rem; }
+    .byline { color: var(--muted); font-size: .9rem; margin-top: 1.4rem; }
+    .grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: .9rem; margin-top: 1rem; }
+    .grid-two { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .card { display: flex; flex-direction: column; align-items: flex-start; gap: .7rem; min-width: 0; padding: 1.15rem; background: #fff; border: 1px solid var(--line); border-top: 2px solid #b37436; }
+    .card p { color: var(--muted); }
+    .card .references { margin-top: auto; color: var(--ink); font-size: .92rem; }
+    .card .references a { display: block; width: fit-content; }
+    .checklist { padding-left: 1.35rem; margin-block: .8rem; }
+    .checklist li { padding-left: .22rem; margin-block: .45rem; }
+    .band { display: grid; gap: .75rem; justify-items: start; padding: clamp(1.15rem, 4vw, 2.4rem); background: #eee7da; border: 1px solid #d2c6b4; border-left: 3px solid #b37436; }
+    .band p { max-width: 65ch; color: var(--muted); }
+    footer { padding-block: 1.5rem; color: var(--muted); border-top: 1px solid var(--line); }
+    footer p + p { margin-top: .4rem; }
+    @media (max-width: 880px) {
+      .grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
+    @media (max-width: 590px) {
+      .grid { grid-template-columns: minmax(0, 1fr); }
+      .card { padding: 1rem; }
+    }
+  </style>
+</head>
+<body>
+  <a class="skip" href="#article">Skip to engineering notes</a>
+  <header class="masthead">
+    <div class="wrap">
+      <div class="masthead-row">
+        <a class="wordmark" href="https://yiruialloy.com/">YIRUI Alloy</a>
+        <a class="repo-link" href="https://github.com/Ben15155/cathodic-protection-engineering-notes">Browse the GitHub repository</a>
+      </div>
+      <div class="hero">
+        <h1>Cathodic Protection Engineering Notes</h1>
+        <p class="lead">What to specify when buying galvanic anodes, impressed-current anodes, test stations, and reference electrodes.</p>
+        <div class="hero-actions">
+          <a class="button" href="./cp-specification-inputs.csv" download>Download CSV</a>
+          <a href="https://yiruialloy.com/products/cathodic-protection/">View CP products</a>
+        </div>
+      </div>
+    </div>
+  </header>
+  <nav class="section-nav" aria-label="On this page">
+    <ul class="wrap">
+      <li><a href="#systems">System selection</a></li>
+      <li><a href="#anodes">Anodes</a></li>
+      <li><a href="#monitoring">Monitoring</a></li>
+      <li><a href="#rfq">RFQ checklist</a></li>
+    </ul>
+  </nav>
+  <main class="wrap" id="article" tabindex="-1">
+    <p class="byline">Maintained by <a href="https://yiruialloy.com/">YIRUI Alloy</a> · Updated <time datetime="2026-12-02">December 2, 2026</time></p>
+
+    <section id="systems" aria-labelledby="systems-title">
+      <h2 id="systems-title">Galvanic and impressed-current systems</h2>
+      <p class="section-intro">Galvanic anodes use the potential difference between the anode alloy and the structure to drive protective current. Impressed-current cathodic protection (ICCP) uses a rectifier and project-specified anodes. The CP designer evaluates the coating, electrolyte resistivity, current distribution, design life, available power, and maintenance access.</p>
+      <p class="section-intro"><a href="https://yiruialloy.com/sacrificial-vs-impressed-current-cathodic-protection-guide/">Read the galvanic and impressed-current selection guide</a></p>
+    </section>
+
+    <section id="anodes" aria-labelledby="anodes-title">
+      <h2 id="anodes-title">Anodes</h2>
+      <div class="grid">
+        <article class="card">
+          <h3>Cast magnesium M1C and AZ63/H-1</h3>
+          <p>Specify high-potential M1C to ASTM B843 when the CP design requires greater driving voltage. Standard-potential AZ63/H-1 follows GB/T 17731-2015 by default. The order can agree another standard. State net alloy mass, geometry and core, and bare or prepackaged supply.</p>
+          <div class="references">
+            <a href="https://yiruialloy.com/products/magnesium-sacrificial-anodes/">Cast magnesium anodes</a>
+            <a href="https://yiruialloy.com/magnesium-sacrificial-anode-selection-guide/">M1C and AZ63 selection</a>
+          </div>
+        </article>
+        <article class="card">
+          <h3>Al-Zn-In anodes</h3>
+          <p>For seawater and marine CP, specify the alloy, service electrolyte, approved steel insert and attachment, and net alloy mass. Agree the electrochemical test method and acceptance limits for the lot. Published historical laboratory results apply to the submitted aluminum-alloy samples.</p>
+          <div class="references">
+            <a href="https://yiruialloy.com/products/aluminum-sacrificial-anodes/">Aluminum sacrificial anodes</a>
+            <a href="https://yiruialloy.com/aluminum-sacrificial-anode-buyer-guide/">Aluminum anode buyer’s guide</a>
+          </div>
+        </article>
+        <article class="card">
+          <h3>ASTM B418 zinc ribbon</h3>
+          <p>Specify Type I or Type II and the governing edition, ribbon section, galvanized steel core, and coil length. Use net zinc-alloy mass for life calculations. For AC mitigation, routing and connections follow the project grounding design.</p>
+          <div class="references">
+            <a href="https://yiruialloy.com/products/zinc-ribbon-anodes/">Zinc ribbon anodes</a>
+            <a href="https://yiruialloy.com/zinc-ribbon-anode-specifications/">Zinc ribbon specifications</a>
+          </div>
+        </article>
+        <article class="card">
+          <h3>Magnesium ribbon</h3>
+          <p>The published reference alloy is ASTM B843 M1C. Specify the ordered alloy, section, steel core, length, net magnesium-alloy mass, and electrical connections.</p>
+          <div class="references">
+            <a href="https://yiruialloy.com/products/magnesium-ribbon-anodes/">Magnesium ribbon anodes</a>
+            <a href="https://yiruialloy.com/magnesium-ribbon-anodes-buyer-guide/">Magnesium ribbon buyer’s guide</a>
+          </div>
+        </article>
+        <article class="card">
+          <h3>Impressed-current anodes</h3>
+          <p>Specify anode family, working environment, rated output, dimensions, cable, sealed joint, and tests. YIRUI sources high-silicon cast iron (HSCI) and mixed metal oxide (MMO) anodes from partner manufacturers and prepackages them to the project specification.</p>
+          <div class="references">
+            <a href="https://yiruialloy.com/impressed-current-anode-specification-guide/">Impressed-current anode specifications</a>
+            <a href="https://yiruialloy.com/impressed-current-linear-anode-system-guide/">Linear anode system guide</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="monitoring" aria-labelledby="monitoring-title">
+      <h2 id="monitoring-title">Monitoring equipment</h2>
+      <div class="grid grid-two">
+        <article class="card">
+          <h3>GRP or steel test stations</h3>
+          <p>Choose glass-reinforced plastic (GRP) where the project requires a nonmetallic enclosure. Specify the grade and coating for a steel body. Include terminals, links, shunts, cable entries, marking, lock, and mounting or burial details in the wiring schedule.</p>
+          <div class="references">
+            <a href="https://yiruialloy.com/products/cp-test-stations/">CP test stations</a>
+            <a href="https://yiruialloy.com/cp-test-station-specification-guide/">Test station wiring and specifications</a>
+          </div>
+        </article>
+        <article class="card">
+          <h3>Cu/CuSO<sub>4</sub> reference electrodes</h3>
+          <p>A copper/copper-sulfate electrode provides the reference for structure-to-soil potential measurements. Specify portable units for surveys and commissioning and permanent buried units at designed monitoring points. Agree permitted drift, comparison conditions, temperature range, and cable details.</p>
+          <div class="references">
+            <a href="https://yiruialloy.com/products/reference-electrodes/">Reference electrodes</a>
+            <a href="https://yiruialloy.com/reference-electrode-spec-sheet-guide/">Reference electrode specifications</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="rfq" aria-labelledby="rfq-title">
+      <h2 id="rfq-title">What to send for quotation review</h2>
+      <ul class="checklist">
+        <li>The governing standard and edition, alloy or component type, and design duty.</li>
+        <li>The service environment and approved drawing, dimensioned sketch, or wiring schedule.</li>
+        <li>Net alloy mass, dimensions, and the core, cable, or terminal interfaces that apply.</li>
+        <li>Quantity, packaging, and the lot tests, inspection records, and acceptance criteria required by the order.</li>
+      </ul>
+      <p class="section-intro"><a href="https://yiruialloy.com/rfq-guides/">View YIRUI’s RFQ guides</a></p>
+    </section>
+
+    <section class="band" id="specification-data" aria-labelledby="data-title">
+      <h2 id="data-title">Cathodic protection specification inputs</h2>
+      <p>The eight-row CSV includes selection criteria, RFQ inputs, product pages, and engineering guides. Use the project design and approved order to set requirements.</p>
+      <a class="button" href="./cp-specification-inputs.csv" download>Download specification inputs CSV</a>
+    </section>
+  </main>
+  <footer>
+    <div class="wrap">
+      <p>Published by <a href="https://yiruialloy.com/">YIRUI Alloy</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+      <p><a href="https://yiruialloy.com/evidence-register/">Evidence register</a> · <a href="https://yiruialloy.com/contact/#rfq-details">Contact for specification review</a></p>
+    </div>
+  </footer>
+</body>
+</html>

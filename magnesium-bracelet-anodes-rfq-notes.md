@@ -2,13 +2,10 @@
 
 Practical specification notes for buyers and engineers, maintained by
 **Jiaozuo Yirui Alloy Material Co., Ltd. (YIRUI Alloy)**, a magnesium and
-aluminum light-alloy foundry in Jiaozuo, Henan, China. YIRUI makes magnesium
-bracelet-type anodes in-house.
+aluminum light-alloy foundry in Jiaozuo, Henan, China.
 
-This note covers what a bracelet anode is in general terms and what a buyer
-needs to state so an enquiry can be quoted in one pass. It deliberately
-contains no sizes, weights or performance figures: those belong to the
-buyer's design and drawing, not to a generic note.
+The project drawing and CP design specify the segment dimensions, alloy
+mass, and electrochemical duty. Send them for review with the items below.
 
 ---
 
@@ -52,7 +49,7 @@ for how to choose.
 4. **Segment geometry**: number of segments per bracelet, segment shape,
    length and thickness, all from the drawing.
 5. **Steel core / insert type**: the insert form, its material and how it
-   protrudes for connection. The insert decides the tooling. Our
+   protrudes for connection. The insert affects the tooling. Our
    [steel-core guide](https://yiruialloy.com/sacrificial-anode-steel-core-guide/)
    explains what to specify.
 6. **Attachment method**: bolted/clamped or welded, as the buyer
@@ -61,13 +58,11 @@ for how to choose.
    type, length and connection method. If not, say so.
 8. **Quantity**: number of bracelets (and spare segments, if any).
 9. **Packing**: any packing or marking requirement.
-10. **Delivery terms**: FOB Qingdao by default. CIF is also possible; state the
-    destination port.
-11. **Documents**: list what is needed. Material certificates are available
-    on request; please state them in the enquiry rather than assume they
-    come with every order.
-12. **Drawing**: a 3D drawing, or a dimensioned drawing in **mm**, is needed
-    for a quote.
+10. **Delivery terms** depend on the accepted quotation. State the requested
+    Incoterm and named port or place.
+11. **Documents and inspection** depend on the accepted purchase order. List
+    the material certificates, tests and acceptance requirements the order needs.
+12. **Drawing**. Send a 3D file or dimensioned drawing in millimeters for review.
 
 ## 4. Common gaps in bracelet enquiries
 
@@ -83,13 +78,10 @@ for how to choose.
 
 ## 5. Sending an enquiry
 
-Enquiries are handled by email. Send the drawing and the checklist items
-above. The structure of a complete enquiry for each product family is
-set out in our [RFQ guides](https://yiruialloy.com/rfq-guides/).
+Send the drawing and checklist items for review. [RFQ guides](https://yiruialloy.com/rfq-guides/)
 
 ---
 
-*License: CC BY 4.0. Reuse with attribution to YIRUI Alloy
-(https://yiruialloy.com). These notes are general guidance; the binding
-documents for any order are the buyer's specification and drawing and the
-material certificate against the governing standard.*
+Licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+Attribute [YIRUI Alloy](https://yiruialloy.com/) with reuse. The project
+specification, approved drawing and accepted order govern supply.
